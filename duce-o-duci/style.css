@@ -42,7 +42,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 #verdict{margin:clamp(18px,3.4vh,36px) 0 auto;max-width:32em}
 h2{font-size:26px;line-height:1.2;font-weight:700}
 #line{margin:8px 0 14px;font-size:20px}
-#result{font-weight:700}
+#result{font-weight:700;font-size:1.25em;line-height:1.3}
 .go{min-height:56px;padding:0 32px;border-radius:28px;background:var(--ink);color:var(--white);font-weight:700}
 #next{margin-top:24px}
 .duce #next{background:var(--white);color:var(--ink)}
@@ -71,3 +71,11 @@ details a{color:inherit;overflow-wrap:anywhere}
 }
 @media(max-width:760px) and (min-height:700px){.photo{height:50svh}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Effects layer: never blocks clicks */
+#fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+#fx i{position:absolute;display:block}
+.spark{width:10px;height:10px;margin:-5px;border-radius:50%;box-shadow:0 0 0 1px #2b0f1466}
+.tomato{width:46px;height:42px;margin:-21px -23px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffb1a0 0 9%,#e8321e 12% 70%,#a5140c)}
+.tomato::after{content:"";position:absolute;left:13px;top:-6px;width:20px;height:14px;background:#2f7a35;clip-path:polygon(50% 0,62% 45%,100% 40%,68% 68%,82% 100%,50% 76%,18% 100%,32% 68%,0 40%,38% 45%)}
+.splat{width:110px;height:110px;margin:-55px;background:radial-gradient(circle,#ff6a4d 0 18%,#d9220f 45%,#a5140c);clip-path:polygon(50% 4%,59% 28%,80% 12%,74% 36%,99% 40%,77% 53%,92% 76%,66% 69%,64% 98%,50% 74%,36% 92%,33% 70%,8% 80%,24% 57%,1% 46%,27% 38%,17% 15%,41% 29%)}
