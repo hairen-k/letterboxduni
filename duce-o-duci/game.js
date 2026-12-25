@@ -51,7 +51,7 @@ function render() {
   if (done) return renderEnd();
   const c = byId[s.deck[s.i]], pick = s.picks[s.i];
   $('progress').innerHTML = s.deck.map((_, i) => `<i class="${i <= s.i ? 'on' : ''}"></i>`).join('');
-  $('progress').setAttribute('aria-label', `Photo ${s.i + 1} of ${s.deck.length}`);
+  $('progress').setAttribute('aria-label', `Foto ${s.i + 1} di ${s.deck.length}`);
   if (shown !== c.id) {
     shown = c.id;
     $('missing').hidden = true;
@@ -62,14 +62,14 @@ function render() {
   $('game').className = pick ? c.v : '';
   $('slot').className = pick && c.v === 'duci' ? 'i' : '';
   $('slot').textContent = !pick ? '' : c.v === 'duci' ? 'ı' : 'e';
-  $('spoken').textContent = pick ? c.v : 'Duce or duci?';
+  $('spoken').textContent = pick ? c.v : 'Duce o duci?';
   $('choices').hidden = !!pick;
   $('verdict').hidden = !pick;
   if (pick) {
     $('name').textContent = c.name;
     $('line').textContent = c.line;
-    $('result').textContent = pick === c.v ? 'You got it.' : `You said ${pick}. It’s ${c.v}.`;
-    $('next').textContent = s.i + 1 === s.deck.length ? 'See your result' : 'Next photo';
+    $('result').textContent = pick === c.v ? 'Indovinato!' : `Hai detto ${pick}. È ${c.v}.`;
+    $('next').textContent = s.i + 1 === s.deck.length ? 'Guarda il risultato' : 'Prossima foto';
   }
   const n = byId[s.deck[s.i + 1]];
   if (n) load(new Image(), n);
@@ -94,16 +94,16 @@ function renderEnd() {
   const total = s.picks.length, duce = s.picks.filter(p => p === 'duce').length;
   const agree = s.picks.filter((p, i) => p === byId[s.deck[i]].v).length;
   const [title, blurb] =
-    duce > total / 2 ? ['You see balconies everywhere', 'Every raised paw is a rally to you. Go and pet something.'] :
-    duce < total / 2 ? ['You would hug anyone', 'One puppy in the photo and you forgive everything. Please be careful with elections.'] :
-    ['Perfectly undecided', 'Half iron fist, half pinched cheeks. Balanced, and slightly worrying.'];
+    duce > total / 2 ? ['Vedi balconi ovunque', 'Per te ogni zampa alzata è un’adunata. Vai ad accarezzare qualcosa.'] :
+    duce < total / 2 ? ['Abbracceresti chiunque', 'Basta un cucciolo nella foto e perdoni tutto. Attento alle elezioni.'] :
+    ['Perfettamente a metà', 'Mezzo pugno di ferro, mezzo pizzicotto sulle guance. Equilibrio, ma un po’ preoccupante.'];
   $('title').textContent = title;
-  $('blurb').textContent = `${blurb} You got ${agree} of ${total} right.`;
+  $('blurb').textContent = `${blurb} Ne hai indovinate ${agree} su ${total}.`;
   $('recap').replaceChildren(...s.deck.map((id, i) => {
     const c = byId[id], li = document.createElement('li'), im = new Image(), b = document.createElement('b');
     load(im, c); im.alt = ''; im.style.objectPosition = c.pos || '';
     b.textContent = c.name;
-    li.append(im, b, s.picks[i] === c.v ? `Right: ${c.v}` : `You: ${s.picks[i]}. Answer: ${c.v}`);
+    li.append(im, b, s.picks[i] === c.v ? `Giusto: ${c.v}` : `Tu: ${s.picks[i]}. Risposta: ${c.v}`);
     return li;
   }));
 }

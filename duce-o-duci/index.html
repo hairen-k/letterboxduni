@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Duce o Duci</title>
-<meta name="description" content="One photo at a time: is it duce, a dictator, or duci, cute in Sicilian?">
+<meta name="description" content="Una foto alla volta: è duce, un dittatore, o duci, carino in siciliano?">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Unbounded:wght@900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,20 +12,20 @@
 <main id="game">
   <div class="photo">
     <img id="pic" alt="">
-    <p id="missing" hidden>This photo didn’t load. Check your connection.</p>
+    <p id="missing" hidden>La foto non si è caricata. Controlla la connessione.</p>
   </div>
   <div class="panel">
     <div id="progress" role="img"></div>
     <h1 id="word"><span aria-hidden="true">duc<span id="slot"></span></span><span class="sr" id="spoken"></span></h1>
     <div id="choices">
-      <button data-a="duce" aria-label="Duce, a dictator"><b>e</b><span>Duce, a dictator</span></button>
-      <button data-a="duci" aria-label="Duci, cute in Sicilian"><b class="i">ı</b><span>Duci, cute in Sicilian</span></button>
+      <button data-a="duce" aria-label="Duce, un dittatore"><b>e</b><span>Duce, un dittatore</span></button>
+      <button data-a="duci" aria-label="Duci, carino in siciliano"><b class="i">ı</b><span>Duci, carino in siciliano</span></button>
     </div>
     <div id="verdict" hidden>
       <h2 id="name"></h2>
       <p id="line"></p>
       <p id="result"></p>
-      <button id="next" class="go">Next photo</button>
+      <button id="next" class="go">Prossima foto</button>
     </div>
   </div>
 </main>
@@ -33,11 +33,11 @@
 <main id="end" hidden>
   <h1 id="title" tabindex="-1"></h1>
   <p id="blurb"></p>
-  <button id="again" class="go">Play again</button>
+  <button id="again" class="go">Gioca ancora</button>
   <ul id="recap"></ul>
   <details>
-    <summary>Photo credits</summary>
-    <p>Photos come from Wikimedia Commons and are resized. Each link leads to its author and licence. This is satire: the joke is on the dictators.</p>
+    <summary>Crediti fotografici</summary>
+    <p>Le foto vengono da Wikimedia Commons e sono ridimensionate. Ogni link porta ad autore e licenza. È satira: si ride dei dittatori.</p>
     <ul id="credits"></ul>
   </details>
 </main>

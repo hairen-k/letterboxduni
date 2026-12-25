@@ -1,16 +1,16 @@
 # Duce o Duci
 
-A one-photo-at-a-time game: is it **duce** (a dictator) or **duci** (cute, in Sicilian: a person, an animal or a gesture, never a dessert)?
+Un gioco con una foto alla volta: è **duce** (un dittatore) o **duci** (carino, in siciliano: una persona, un animale o un gesto, mai un dolce)?
 
-Open `index.html` in a browser. There is nothing to install or build. A round is 12 photos. Click a letter, or use the arrow keys or the E and I keys.
+Apri `index.html` nel browser. Non c’è niente da installare. Ogni partita ha 12 foto. Clicca una lettera, oppure usa le frecce o i tasti E e I.
 
-- `cards.js` is the deck: photo, joke and answer for each card.
-- Photos load from Wikimedia Commons until you save local copies.
+- `cards.js` è il mazzo: foto, battuta e risposta per ogni carta.
+- Le foto si caricano da Wikimedia Commons finché non salvi le copie locali.
 
-## Save the photos locally
+## Salvare le foto in locale
 
-Wikimedia asks automated tools to identify who runs them, so pass a contact. It goes to Wikimedia only and is not stored.
+Wikimedia chiede agli strumenti automatici di dire chi li usa, quindi indica un contatto. Va solo a Wikimedia e non viene salvato.
 
-    WIKIMEDIA_CONTACT="you@example.com" python3 fetch-photos.py
+    WIKIMEDIA_CONTACT="tu@example.com" python3 fetch-photos.py
 
-This fills `img/` and writes authors and licences to `photos.js`, which the credits then show.
+Riempie `img/` e scrive autori e licenze in `photos.js`, che poi compaiono nei crediti.
