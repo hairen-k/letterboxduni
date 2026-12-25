@@ -12,6 +12,8 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 #game.duce{background:var(--red);color:var(--white)}
 #game.duci{background:var(--pink)}
 .photo{position:relative;height:100svh;position:sticky;top:0;background:#0002}
+#backdrop{position:absolute;inset:0;background:center/cover;filter:blur(28px) brightness(.7);transform:scale(1.15)}
+.photo{overflow:hidden}
 #pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 #missing{position:absolute;inset:auto 24px 24px;padding:12px 16px;background:var(--white);color:var(--ink)}
 .panel{display:flex;flex-direction:column;padding:clamp(20px,3.4vw,52px)}

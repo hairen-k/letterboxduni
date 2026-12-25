@@ -126,9 +126,12 @@ function render() {
     shown = c.id;
     $('missing').hidden = true;
     load($('pic'), c, () => { $('missing').hidden = false; });
+    // Wide group shots are shown whole, over a blurred copy of themselves.
+    $('backdrop').style.backgroundImage = c.fit && PHOTOS[c.id] ? `url("${PHOTOS[c.id].img}")` : '';
   }
   $('pic').alt = c.alt;
   $('pic').style.objectPosition = c.pos || '';
+  $('pic').style.objectFit = c.fit || '';
   $('game').className = pick ? c.v : '';
   $('slot').className = pick && c.v === 'duci' ? 'i' : '';
   $('slot').textContent = !pick ? '' : c.v === 'duci' ? 'ı' : 'e';
@@ -184,7 +187,7 @@ $('credits').replaceChildren(...CARDS.map(c => {
   const li = document.createElement('li'), a = document.createElement('a');
   a.href = page(c); a.textContent = c.file;
   const p = PHOTOS[c.id];
-  li.append(a, p ? `, ${p.by}, ${p.lic}` : '');
+  li.append(a, p?.by ? `, ${p.by}, ${p.lic}` : '');
   return li;
 }));
 

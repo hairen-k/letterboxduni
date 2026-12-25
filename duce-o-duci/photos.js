@@ -59,5 +59,40 @@ const PHOTOS = {
   "img": "img/goslings.jpg",
   "by": "StockSnap",
   "lic": "CC0"
+ },
+ "putin-puppy": {
+  "img": "img/putin-puppy.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "kim": {
+  "img": "img/kim.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "hockey": {
+  "img": "img/hockey.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "hockey-goal": {
+  "img": "img/hockey-goal.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "luka-helmet": {
+  "img": "img/luka-helmet.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "snow": {
+  "img": "img/snow.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
+ },
+ "summit": {
+  "img": "img/summit.jpg",
+  "by": "Kremlin.ru",
+  "lic": "CC BY 4.0"
  }
 };

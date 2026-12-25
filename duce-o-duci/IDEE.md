@@ -10,7 +10,7 @@ La scelta è solo tra le due: niente “tutt’e due”.
 
 ## Le mie idee iniziali
 
-- [ ] Kim Jong Un, che è sia Duce sia Duci
+- [x] Kim Jong Un, che è sia Duce sia Duci
 - [x] Un gatto con il braccio teso da saluto nazista
 - [ ] I gabbiani che fanno il saluto romano (da una pagina Facebook italiana: recuperare il nome e chiedere il permesso di usare le foto)
 
@@ -18,7 +18,7 @@ La scelta è solo tra le due: niente “tutt’e due”.
 
 ### Dittatori con un lato tenero
 - [ ] Mussolini che coccola un cucciolo di leone
-- [ ] Putin che riceve un cucciolo
+- [x] Putin che riceve un cucciolo
 - [ ] Berdimuhamedow che bacia un cucciolo di alabai, o la sua statua d’oro a forma di cane
 - [ ] Lukashenko con il cagnolino bianco, o fiero delle sue patate
 - [ ] Il labrador di Ceaușescu, nominato (pare) colonnello
@@ -57,4 +57,5 @@ E il bottone “tutt’e due”.
 
 ## Aggiunte strada facendo (già online)
 - [x] Il ritratto di Mussolini
+- [x] Putin e Lukashenko (hockey, neve), Putin e Berdimuhamedow in poltrona
 - [x] Cuccioli, gattini, ochette, un asinello e due shiba inu
