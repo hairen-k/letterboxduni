@@ -1,6 +1,6 @@
 # Duce o Duci
 
-A one-photo-at-a-time game: is it **duce** (a dictator) or **duci** (sweet, in Sicilian)?
+A one-photo-at-a-time game: is it **duce** (a dictator) or **duci** (cute, in Sicilian: a person, an animal or a gesture, never a dessert)?
 
 Open `index.html` in a browser. There is nothing to install or build. A round is 12 photos. Click a letter, or use the arrow keys or the E and I keys.
 

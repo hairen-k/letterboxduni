@@ -94,9 +94,9 @@ function renderEnd() {
   const total = s.picks.length, duce = s.picks.filter(p => p === 'duce').length;
   const agree = s.picks.filter((p, i) => p === byId[s.deck[i]].v).length;
   const [title, blurb] =
-    duce > total / 2 ? ['You see balconies everywhere', 'Every raised paw is a rally to you. Have a cannolo and lie down.'] :
-    duce < total / 2 ? ['Too sweet for your own good', 'You would offer a granita to anyone with a moustache. Never vote hungry.'] :
-    ['Perfectly bittersweet', 'Half dictator, half dessert. A balanced palate, and a slightly worrying one.'];
+    duce > total / 2 ? ['You see balconies everywhere', 'Every raised paw is a rally to you. Go and pet something.'] :
+    duce < total / 2 ? ['You would hug anyone', 'One puppy in the photo and you forgive everything. Please be careful with elections.'] :
+    ['Perfectly undecided', 'Half iron fist, half pinched cheeks. Balanced, and slightly worrying.'];
   $('title').textContent = title;
   $('blurb').textContent = `${blurb} You and Nonna agreed on ${agree} of ${total}.`;
   $('recap').replaceChildren(...s.deck.map((id, i) => {
