@@ -14,14 +14,14 @@ const CARDS = [
   { id: 'kitler', v: 'duce', file: 'Cat that looks like hitler in a sink.jpg', name: 'Un gatto-Hitler nel suo bunker', alt: 'Un gatto con una macchia scura a forma di baffetti, seduto in un lavandino', line: 'I baffetti sono un caso. Il piano per invadere la cucina no.' },
 
   // Looks duci, is a Duce
-  { id: 'balcony-cat', v: 'duce', file: 'Cat on balcony.jpg', name: 'Il discorso dal balcone', alt: 'Un gatto su un balcone', line: 'Si è affacciato, ha guardato la folla e non ha detto niente. La folla era un piccione. Il piccione ha pianto.' },
-  { id: 'malta-cat', v: 'duci', file: 'Citizen of Malta-1.jpg', name: 'Il vicino di Malta', alt: 'Un gatto su un balcone a Malta', line: 'Stesso genere di balcone, altra politica. Questo vuole solo che lo saluti.' },
+  { id: 'balcony-cat', v: 'duce', file: 'dog-animal_HT4QMOFM1R.jpg', src: 'https://stocksnap.io/photo/dog-animal-HT4QMOFM1R', pos: '50% 50%', name: 'Il discorso dal balcone', alt: 'Uno shiba inu affacciato dietro una ringhiera', line: 'Si è affacciato, ha guardato la folla e non ha detto niente. La folla si è commossa lo stesso.' },
+  { id: 'malta-cat', v: 'duce', file: 'cat-blackcat_PONWAT2C3P.jpg', src: 'https://stocksnap.io/photo/cat-blackcat-PONWAT2C3P', pos: '55% 40%', name: 'Il trono', alt: 'Un gatto nero sdraiato in alto su un tronco, con aria di comando', line: 'Guarda i sudditi dall’alto. La cena è in ritardo e qualcuno pagherà.' },
   { id: 'arm-cat', v: 'duce', file: 'Tonkinese with stretched paw.jpg', name: 'Si stava solo stiracchiando', alt: 'Un gatto marrone sdraiato su un pavimento di legno con una zampa tesa', line: '“Mi si era addormentata la zampa”, ha dichiarato l’avvocato del gatto.' },
-  { id: 'arm-cat-2', v: 'duci', file: 'Orange Tabby Cat Reaching on Carpet.JPG', name: 'La zampina', alt: 'Un gatto arancione su un tappeto che allunga una zampa', line: 'Non è un saluto romano. Ti sta chiedendo di tenergli la zampa.' },
+  { id: 'arm-cat-2', v: 'duce', file: 'cat-grooming_7BXCZNT5JF.jpg', src: 'https://stocksnap.io/photo/cat-grooming-7BXCZNT5JF', pos: '45% 40%', name: 'Il saluto', alt: 'Un gatto con una zampa alzata, gli occhi chiusi e la lingua fuori', line: 'Dice che si stava lavando. La zampa, però, è un po’ troppo tesa.' },
   { id: 'goose', v: 'duce', file: 'Canada goose hissing in JBWR (25191).jpg', name: 'Un’oca', alt: 'Primo piano di un’oca che soffia con il becco aperto', line: 'Nessun partito, nessun programma, solo rabbia. Controlla tutto il sentiero e vuole anche lo stagno.' },
-  { id: 'goose-2', v: 'duce', file: 'Goose attack.jpg', name: 'Politica estera da oca', alt: 'Un’oca in posa aggressiva', line: 'Le trattative sono fallite. Non c’erano trattative.' },
-  { id: 'chihuahua', v: 'duce', file: 'Killer Chihuahua.jpg', name: 'Il comizio', alt: 'Un chihuahua che ringhia', line: 'Due chili di cane, quaranta di ideologia. La storia insegna: occhio ai piccoletti che urlano.' },
-  { id: 'rooster', v: 'duce', file: 'Rooster portrait2.jpg', name: 'La mascella, il profilo, il copricapo', alt: 'Ritratto di un gallo con una grande cresta rossa', line: 'Si prende il merito del sorgere del sole, ogni giorno, a gran voce.' },
+  { id: 'goose-2', v: 'duce', file: 'goose-wildlife_D2Q1OTYK3S.jpg', src: 'https://stocksnap.io/photo/goose-wildlife-D2Q1OTYK3S', pos: '50% 50%', name: 'L’adunata', alt: 'Un’oca con le ali spalancate sull’acqua', line: 'Apre le ali e pretende un applauso. Nessuno osa andarsene.' },
+  { id: 'chihuahua', v: 'duci', file: 'animals-dogs_27CFY256HO.jpg', src: 'https://stocksnap.io/photo/animals-dogs-27CFY256HO', pos: '45% 50%', name: 'Un chihuahua sotto le coperte', alt: 'Un piccolo chihuahua avvolto in una coperta bianca e blu', line: 'Oggi il comizio è annullato: fa troppo freddo.' },
+  { id: 'rooster', v: 'duce', file: 'rooster-chicken_QO1T5C5HPY.jpg', src: 'https://stocksnap.io/photo/rooster-chicken-QO1T5C5HPY', pos: '50% 40%', name: 'La mascella, il profilo, il copricapo', alt: 'Primo piano di profilo di un gallo con una grande cresta rossa', line: 'Si prende il merito del sorgere del sole, ogni giorno, a gran voce.' },
   { id: 'angry-baby', v: 'duce', file: 'Angry Baby Vigelands Park Oslo 2011.JPG', name: 'Sinnataggen, il bimbo arrabbiato di Oslo', alt: 'Statua in bronzo di un bimbo furioso con i pugni chiusi', line: 'Pelato, furioso, pugni chiusi, e ha già la sua statua.' },
   { id: 'pilot-dog', v: 'duce', file: 'Dog Dressed as Air Force Pilot (8126558830).jpg', name: 'Il comandante dell’aviazione', alt: 'Un cane vestito da pilota militare', line: 'Si è promosso da solo martedì. Le medaglie sono biscotti.' },
 
@@ -30,13 +30,20 @@ const CARDS = [
   { id: 'hynkel', v: 'duci', file: 'Dictator charlie5.jpg', name: 'Ancora Chaplin', alt: 'Foto in bianco e nero di Charlie Chaplin ne Il grande dittatore', line: 'Ha fatto un film intero per ridicolizzare un dittatore. Quella fronte si merita un bacio.' },
   { id: 'pug', v: 'duci', file: 'Pug wearing a hat.JPG', name: 'Un carlino col cappello', alt: 'Un carlino su una poltrona con un berretto di lana con le orecchie tonde', line: 'Il cipiglio di un colonnello, il cappello di un orsetto. Nessuna mira espansionistica oltre la poltrona.' },
 
-  { id: 'donkey', v: 'duci', file: 'Donkey-Foal.jpg', name: 'Un asinello', alt: 'Un puledro d’asino che dorme', line: 'Dorme sul lavoro, non ha opinioni, ha orecchie enormi. Vota asinello.' },
+  { id: 'donkey', v: 'duci', file: 'donkey-horse_C2TG4BQESV.jpg', src: 'https://stocksnap.io/photo/donkey-horse-C2TG4BQESV', pos: '40% 40%', name: 'Un asinello', alt: 'Un asinello con le orecchie dritte su un prato', line: 'Non ha opinioni, ha orecchie enormi. Vota asinello.' },
 
   // Pure Duce
   { id: 'portrait', v: 'duce', file: 'Mussolini mezzobusto.jpg', name: 'Lui in persona', alt: 'Ritratto in bianco e nero di Benito Mussolini in uniforme a braccia conserte', line: 'L’originale. Se hai detto duci, dobbiamo parlare.' },
   { id: 'swimmer', v: 'duce', file: 'Benito Mussolini as swimmer (1928).jpg', name: 'Mussolini al mare, 1928', alt: 'Benito Mussolini in costume da bagno', line: 'Decenni prima che Putin si togliesse la maglietta, c’era questo. L’originale, e nessuno l’aveva chiesto.' },
   { id: 'wheat', v: 'duce', file: 'Benito Mussolini threshing wheat 01.jpg', name: 'Mussolini trebbia il grano', alt: 'Benito Mussolini che trebbia il grano', line: 'Uno trebbia per le telecamere, tutti gli altri trebbiano per il resto dell’estate.' },
   { id: 'braschi', v: 'duce', file: 'Palazzo Braschi Fascist Poster, 1934.png', name: 'Palazzo Braschi, Roma, 1934', alt: 'Un palazzo coperto da un faccione gigante e dalla parola SI ripetuta molte volte', line: 'Un faccione e più di cento “sì”. La votazione era di una sottigliezza unica.' },
+
+  // Animals from StockSnap (CC0)
+  { id: 'shiba', v: 'duce', file: 'dog-animal_DOTORLBDD7.jpg', src: 'https://stocksnap.io/photo/dog-animal-DOTORLBDD7', pos: '55% 40%', name: 'Il mento in fuori', alt: 'Uno shiba inu che tiene il mento alto con aria soddisfatta', line: 'Sguardo all’orizzonte, mento alto, nessun dubbio. Mai.' },
+  { id: 'puppy', v: 'duci', file: 'dog-puppy_TBA5BQMCQE.jpg', src: 'https://stocksnap.io/photo/dog-puppy-TBA5BQMCQE', pos: '60% 50%', name: 'Un cucciolo', alt: 'Un cucciolo di spaniel color miele sdraiato', line: 'Ha rosicchiato una ciabatta. È già stato perdonato.' },
+  { id: 'kitten', v: 'duci', file: 'cat-kitten_ANDO7YTHVB.jpg', src: 'https://stocksnap.io/photo/cat-kitten-ANDO7YTHVB', pos: '50% 40%', name: 'Un gattino sul velluto rosso', alt: 'Un gattino bianco e nero su una coperta rossa', line: 'Il tappeto rosso c’è, le manie di grandezza no.' },
+  { id: 'kitten-2', v: 'duci', file: 'animal-face_PP1NWE5XWK.jpg', src: 'https://stocksnap.io/photo/animal-face-PP1NWE5XWK', pos: '50% 40%', name: 'Un gattino tigrato', alt: 'Un gattino tigrato che guarda in camera', line: 'Ti chiede solo una cosa: tutto. Con molta gentilezza.' },
+  { id: 'goslings', v: 'duci', file: 'goose-animal_WB3YDYHF0D.jpg', src: 'https://stocksnap.io/photo/goose-animal-WB3YDYHF0D', pos: '50% 50%', name: 'Gli ochetti', alt: 'Quattro pulcini d’oca gialli e soffici', line: 'Da grandi comanderanno tutto il parco. Per ora sono batuffoli.' },
 
   // Always last. "Duci" is also the Italian plural of "duce".
   { id: 'plural', v: 'duci', finale: true, file: 'Historical dictators.jpg', name: 'Domanda trabocchetto', alt: 'Sei ritratti di dittatori del Novecento', line: 'Un duce, due duci. Vince la grammatica italiana, e qui di carino non c’è nessuno.' }

@@ -7,6 +7,7 @@ const byId = Object.fromEntries(CARDS.map(c => [c.id, c]));
 // (Commons has no 960px copy of smaller photos).
 function sources(c) {
   const local = PHOTOS[c.id] ? [PHOTOS[c.id].img] : [];
+  if (c.src) return local; // not on Commons: the saved copy is the only one
   const base = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(c.file.replaceAll(' ', '_'));
   return [...local, base + '?width=960', base];
 }
@@ -18,7 +19,7 @@ function load(img, c, failed) {
   };
   img.src = list.shift();
 }
-const page = c => 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(c.file.replaceAll(' ', '_'));
+const page = c => c.src || 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(c.file.replaceAll(' ', '_'));
 
 // One phrase per photo, in order, so a redraw never changes it.
 const RIGHT = [

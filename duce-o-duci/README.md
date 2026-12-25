@@ -5,7 +5,7 @@ Un gioco con una foto alla volta: è **duce** (un dittatore) o **duci** (carino,
 Apri `index.html` nel browser. Non c’è niente da installare. Ogni partita ha 12 foto. Clicca una lettera, oppure usa le frecce o i tasti E e I.
 
 - `cards.js` è il mazzo: foto, battuta e risposta per ogni carta.
-- Le foto si caricano da Wikimedia Commons finché non salvi le copie locali.
+- Le foto degli animali di StockSnap (CC0) sono in `img/`. Le altre si caricano da Wikimedia Commons finché non salvi le copie locali.
 
 ## Salvare le foto in locale
 
