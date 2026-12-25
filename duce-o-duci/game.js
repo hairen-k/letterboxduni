@@ -68,7 +68,7 @@ function render() {
   if (pick) {
     $('name').textContent = c.name;
     $('line').textContent = c.line;
-    $('nonna').textContent = pick === c.v ? 'Nonna agrees with you.' : `You said ${pick}. Nonna disagrees.`;
+    $('result').textContent = pick === c.v ? 'You got it.' : `You said ${pick}. It’s ${c.v}.`;
     $('next').textContent = s.i + 1 === s.deck.length ? 'See your result' : 'Next photo';
   }
   const n = byId[s.deck[s.i + 1]];
@@ -98,12 +98,12 @@ function renderEnd() {
     duce < total / 2 ? ['You would hug anyone', 'One puppy in the photo and you forgive everything. Please be careful with elections.'] :
     ['Perfectly undecided', 'Half iron fist, half pinched cheeks. Balanced, and slightly worrying.'];
   $('title').textContent = title;
-  $('blurb').textContent = `${blurb} You and Nonna agreed on ${agree} of ${total}.`;
+  $('blurb').textContent = `${blurb} You got ${agree} of ${total} right.`;
   $('recap').replaceChildren(...s.deck.map((id, i) => {
     const c = byId[id], li = document.createElement('li'), im = new Image(), b = document.createElement('b');
     load(im, c); im.alt = ''; im.style.objectPosition = c.pos || '';
     b.textContent = c.name;
-    li.append(im, b, s.picks[i] === c.v ? `You and Nonna: ${c.v}` : `You: ${s.picks[i]}. Nonna: ${c.v}`);
+    li.append(im, b, s.picks[i] === c.v ? `Right: ${c.v}` : `You: ${s.picks[i]}. Answer: ${c.v}`);
     return li;
   }));
 }

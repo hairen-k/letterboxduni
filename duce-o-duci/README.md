@@ -4,7 +4,7 @@ A one-photo-at-a-time game: is it **duce** (a dictator) or **duci** (cute, in Si
 
 Open `index.html` in a browser. There is nothing to install or build. A round is 12 photos. Click a letter, or use the arrow keys or the E and I keys.
 
-- `cards.js` is the deck: photo, joke and Nonna's verdict for each card.
+- `cards.js` is the deck: photo, joke and answer for each card.
 - Photos load from Wikimedia Commons until you save local copies.
 
 ## Save the photos locally

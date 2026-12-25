@@ -42,7 +42,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 #verdict{margin:clamp(18px,3.4vh,36px) 0 auto;max-width:32em}
 h2{font-size:26px;line-height:1.2;font-weight:700}
 #line{margin:8px 0 14px;font-size:20px}
-#nonna{font-weight:700}
+#result{font-weight:700}
 .go{min-height:56px;padding:0 32px;border-radius:28px;background:var(--ink);color:var(--white);font-weight:700}
 #next{margin-top:24px}
 .duce #next{background:var(--white);color:var(--ink)}
